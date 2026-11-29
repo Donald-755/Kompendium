@@ -1,0 +1,17 @@
+{
+  "name": "Deutschland-Kompendium",
+  "short_name": "Kompendium",
+  "description": "Bundesländer, Landkreise, Geschichte, Grundgesetz und vieles mehr über die Bundesrepublik Deutschland.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FDFDFB",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
